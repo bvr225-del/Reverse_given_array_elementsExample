@@ -1,0 +1,29 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Reverse_given_array_elementsExample
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int[] a = { 1, 2, 3, 4, 5 };//size not declare here.we can also create the array 
+            for (int i = 0; i < a.Length; i++)
+            {
+                Console.Write(a[i] + " ");
+            }
+            Array.Reverse(a);//array is a predefined class in system namespace and array class having reverse method.
+            //reverse will reverse the values of given array.
+            Console.WriteLine(" ");
+            Console.WriteLine("Reversed Array ");
+            for (int i = 0; i < a.Length; i++)
+            {
+                Console.Write(a[i] + " ");
+            }
+            Console.ReadLine();
+        }
+    }
+}
